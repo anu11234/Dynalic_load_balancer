@@ -1,0 +1,263 @@
+2025-12-21T11:03:36.157Z | ::1 | GET / | -> Backend-2 | 200 | 577ms
+2025-12-21T11:04:28.708Z | ::1 | GET / | -> Backend-1 | 200 | 6924ms
+2025-12-21T11:04:28.916Z | ::1 | GET / | -> Backend-1 | 200 | 6719ms
+2025-12-21T11:04:28.916Z | ::1 | GET / | -> Backend-1 | 200 | 6721ms
+2025-12-21T11:04:28.917Z | ::1 | GET / | -> Backend-1 | 200 | 6725ms
+2025-12-21T11:04:28.918Z | ::1 | GET / | -> Backend-1 | 200 | 6727ms
+2025-12-21T11:04:28.919Z | ::1 | GET / | -> Backend-1 | 200 | 6727ms
+2025-12-21T11:04:28.919Z | ::1 | GET / | -> Backend-1 | 200 | 6732ms
+2025-12-21T11:04:28.923Z | ::1 | GET / | -> Backend-2 | 200 | 6730ms
+2025-12-21T11:04:28.925Z | ::1 | GET / | -> Backend-2 | 200 | 6730ms
+2025-12-21T11:04:28.925Z | ::1 | GET / | -> Backend-2 | 200 | 6734ms
+2025-12-21T11:04:28.927Z | ::1 | GET / | -> Backend-2 | 200 | 6736ms
+2025-12-21T11:04:28.927Z | ::1 | GET / | -> Backend-2 | 200 | 6735ms
+2025-12-21T11:04:28.926Z | ::1 | GET / | -> Backend-2 | 200 | 6735ms
+2025-12-21T11:04:28.930Z | ::1 | GET / | -> Backend-2 | 200 | 6737ms
+2025-12-21T11:04:28.929Z | ::1 | GET / | -> Backend-1 | 200 | 6737ms
+2025-12-21T11:04:28.928Z | ::1 | GET / | -> Backend-2 | 200 | 6736ms
+2025-12-21T11:04:28.931Z | ::1 | GET / | -> Backend-1 | 200 | 6737ms
+2025-12-21T11:04:28.932Z | ::1 | GET / | -> Backend-2 | 200 | 6737ms
+2025-12-21T11:04:28.928Z | ::1 | GET / | -> Backend-2 | 200 | 6737ms
+2025-12-21T11:04:28.933Z | ::1 | GET / | -> Backend-1 | 200 | 6739ms
+2025-12-21T11:04:28.935Z | ::1 | GET / | -> Backend-1 | 200 | 6739ms
+2025-12-21T11:04:28.936Z | ::1 | GET / | -> Backend-2 | 200 | 6741ms
+2025-12-21T11:04:28.938Z | ::1 | GET / | -> Backend-2 | 200 | 6740ms
+2025-12-21T11:04:28.937Z | ::1 | GET / | -> Backend-1 | 200 | 6742ms
+2025-12-21T11:04:28.939Z | ::1 | GET / | -> Backend-2 | 200 | 6741ms
+2025-12-21T11:04:28.938Z | ::1 | GET / | -> Backend-1 | 200 | 6742ms
+2025-12-21T11:04:28.940Z | ::1 | GET / | -> Backend-1 | 200 | 6741ms
+2025-12-21T11:04:28.934Z | ::1 | GET / | -> Backend-2 | 200 | 6742ms
+2025-12-21T11:04:28.941Z | ::1 | GET / | -> Backend-2 | 200 | 6741ms
+2025-12-21T11:04:28.942Z | ::1 | GET / | -> Backend-1 | 200 | 7038ms
+2025-12-21T11:04:28.945Z | ::1 | GET / | -> Backend-1 | 200 | 7040ms
+2025-12-21T11:04:28.943Z | ::1 | GET / | -> Backend-2 | 200 | 7041ms
+2025-12-21T11:04:28.957Z | ::1 | GET / | -> Backend-2 | 200 | 7910ms
+2025-12-21T11:04:28.957Z | ::1 | GET / | -> Backend-1 | 200 | 7910ms
+2025-12-21T11:04:28.958Z | ::1 | GET / | -> Backend-2 | 200 | 7979ms
+2025-12-21T11:04:34.976Z | ::1 | GET / | -> Backend-2 | 200 | 1964ms
+2025-12-21T11:04:28.971Z | ::1 | GET / | -> Backend-1 | 200 | 7968ms
+2025-12-21T11:06:07.334Z | ::1 | GET / | -> Backend-3 | 200 | 8090ms
+2025-12-21T11:06:07.543Z | ::1 | GET / | -> Backend-1 | 200 | 7882ms
+2025-12-21T11:06:07.548Z | ::1 | GET / | -> Backend-3 | 200 | 7876ms
+2025-12-21T11:06:07.544Z | ::1 | GET / | -> Backend-2 | 200 | 7881ms
+2025-12-21T11:06:07.544Z | ::1 | GET / | -> Backend-3 | 200 | 7881ms
+2025-12-21T11:06:07.537Z | ::1 | GET / | -> Backend-2 | 200 | 7887ms
+2025-12-21T11:06:07.546Z | ::1 | GET / | -> Backend-2 | 200 | 7881ms
+2025-12-21T11:06:07.546Z | ::1 | GET / | -> Backend-3 | 200 | 7880ms
+2025-12-21T11:06:07.549Z | ::1 | GET / | -> Backend-2 | 200 | 7878ms
+2025-12-21T11:06:07.547Z | ::1 | GET / | -> Backend-1 | 200 | 7880ms
+2025-12-21T11:06:07.550Z | ::1 | GET / | -> Backend-1 | 200 | 7878ms
+2025-12-21T11:06:07.550Z | ::1 | GET / | -> Backend-3 | 200 | 7878ms
+2025-12-21T11:06:07.551Z | ::1 | GET / | -> Backend-2 | 200 | 7878ms
+2025-12-21T11:06:07.545Z | ::1 | GET / | -> Backend-1 | 200 | 7881ms
+2025-12-21T11:06:07.553Z | ::1 | GET / | -> Backend-2 | 200 | 7876ms
+2025-12-21T11:06:07.552Z | ::1 | GET / | -> Backend-1 | 200 | 7876ms
+2025-12-21T11:06:07.552Z | ::1 | GET / | -> Backend-3 | 200 | 7877ms
+2025-12-21T11:06:07.554Z | ::1 | GET / | -> Backend-3 | 200 | 7876ms
+2025-12-21T11:06:07.554Z | ::1 | GET / | -> Backend-1 | 200 | 7876ms
+2025-12-21T11:06:07.555Z | ::1 | GET / | -> Backend-1 | 200 | 7876ms
+2025-12-21T11:06:07.558Z | ::1 | GET / | -> Backend-2 | 200 | 7873ms
+2025-12-21T11:06:07.555Z | ::1 | GET / | -> Backend-2 | 200 | 7875ms
+2025-12-21T11:06:07.557Z | ::1 | GET / | -> Backend-3 | 200 | 7874ms
+2025-12-21T11:06:07.559Z | ::1 | GET / | -> Backend-3 | 200 | 7873ms
+2025-12-21T11:06:07.559Z | ::1 | GET / | -> Backend-1 | 200 | 7873ms
+2025-12-21T11:06:07.562Z | ::1 | GET / | -> Backend-3 | 200 | 7871ms
+2025-12-21T11:06:07.560Z | ::1 | GET / | -> Backend-2 | 200 | 7872ms
+2025-12-21T11:06:07.562Z | ::1 | GET / | -> Backend-2 | 200 | 7872ms
+2025-12-21T11:06:07.563Z | ::1 | GET / | -> Backend-1 | 200 | 7872ms
+2025-12-21T11:06:07.564Z | ::1 | GET / | -> Backend-3 | 200 | 7871ms
+2025-12-21T11:06:07.561Z | ::1 | GET / | -> Backend-1 | 200 | 7872ms
+2025-12-21T11:06:07.565Z | ::1 | GET / | -> Backend-2 | 200 | 7871ms
+2025-12-21T11:06:07.566Z | ::1 | GET / | -> Backend-3 | 200 | 8310ms
+2025-12-21T11:06:07.577Z | ::1 | GET / | -> Backend-2 | 200 | 8300ms
+2025-12-21T11:06:07.566Z | ::1 | GET / | -> Backend-1 | 200 | 8310ms
+2025-12-21T11:06:07.578Z | ::1 | GET / | -> Backend-1 | 200 | 8299ms
+2025-12-21T11:06:07.579Z | ::1 | GET / | -> Backend-1 | 200 | 8299ms
+2025-12-21T11:06:07.578Z | ::1 | GET / | -> Backend-3 | 200 | 8299ms
+2025-12-21T11:06:07.579Z | ::1 | GET / | -> Backend-2 | 200 | 8299ms
+2025-12-21T11:06:07.580Z | ::1 | GET / | -> Backend-3 | 200 | 9333ms
+2025-12-21T11:06:07.592Z | ::1 | GET / | -> Backend-1 | 200 | 9374ms
+2025-12-21T11:06:07.591Z | ::1 | GET / | -> Backend-2 | 200 | 9376ms
+2025-12-21T11:06:14.194Z | ::1 | GET / | -> Backend-3 | 200 | 2774ms
+2025-12-21T11:06:14.194Z | ::1 | GET / | -> Backend-2 | 200 | 2774ms
+2025-12-21T11:07:18.625Z | ::1 | GET / | -> Backend-2 | 200 | 13593ms
+2025-12-21T11:07:18.830Z | ::1 | GET / | -> Backend-1 | 200 | 13390ms
+2025-12-21T11:07:18.877Z | ::1 | GET / | -> Backend-2 | 200 | 13342ms
+2025-12-21T11:07:18.839Z | ::1 | GET / | -> Backend-2 | 200 | 13382ms
+2025-12-21T11:07:18.838Z | ::1 | GET / | -> Backend-1 | 200 | 13383ms
+2025-12-21T11:07:18.837Z | ::1 | GET / | -> Backend-2 | 200 | 13383ms
+2025-12-21T11:07:18.844Z | ::1 | GET / | -> Backend-1 | 200 | 13379ms
+2025-12-21T11:07:18.841Z | ::1 | GET / | -> Backend-2 | 200 | 13381ms
+2025-12-21T11:07:18.861Z | ::1 | GET / | -> Backend-2 | 200 | 13363ms
+2025-12-21T11:07:18.840Z | ::1 | GET / | -> Backend-1 | 200 | 13382ms
+2025-12-21T11:07:18.860Z | ::1 | GET / | -> Backend-1 | 200 | 13364ms
+2025-12-21T11:07:18.868Z | ::1 | GET / | -> Backend-1 | 200 | 13357ms
+2025-12-21T11:07:18.853Z | ::1 | GET / | -> Backend-2 | 200 | 13370ms
+2025-12-21T11:07:18.871Z | ::1 | GET / | -> Backend-2 | 200 | 13354ms
+2025-12-21T11:07:18.874Z | ::1 | GET / | -> Backend-1 | 200 | 13352ms
+2025-12-21T11:07:18.879Z | ::1 | GET / | -> Backend-1 | 200 | 13348ms
+2025-12-21T11:07:18.905Z | ::1 | GET / | -> Backend-2 | 200 | 13323ms
+2025-12-21T11:07:18.908Z | ::1 | GET / | -> Backend-2 | 200 | 13321ms
+2025-12-21T11:07:18.906Z | ::1 | GET / | -> Backend-1 | 200 | 13324ms
+2025-12-21T11:07:18.910Z | ::1 | GET / | -> Backend-1 | 200 | 13323ms
+2025-12-21T11:07:18.911Z | ::1 | GET / | -> Backend-2 | 200 | 13323ms
+2025-12-21T11:07:18.914Z | ::1 | GET / | -> Backend-1 | 200 | 13321ms
+2025-12-21T11:07:18.915Z | ::1 | GET / | -> Backend-2 | 200 | 13319ms
+2025-12-21T11:07:18.919Z | ::1 | GET / | -> Backend-2 | 200 | 13316ms
+2025-12-21T11:07:18.917Z | ::1 | GET / | -> Backend-1 | 200 | 13319ms
+2025-12-21T11:07:18.922Z | ::1 | GET / | -> Backend-1 | 200 | 13314ms
+2025-12-21T11:07:18.923Z | ::1 | GET / | -> Backend-2 | 200 | 13314ms
+2025-12-21T11:07:18.924Z | ::1 | GET / | -> Backend-1 | 200 | 13314ms
+2025-12-21T11:07:18.925Z | ::1 | GET / | -> Backend-2 | 200 | 13313ms
+2025-12-21T11:07:18.927Z | ::1 | GET / | -> Backend-1 | 200 | 13312ms
+2025-12-21T11:07:18.928Z | ::1 | GET / | -> Backend-2 | 200 | 13311ms
+2025-12-21T11:07:18.929Z | ::1 | GET / | -> Backend-1 | 200 | 13311ms
+2025-12-21T11:07:18.931Z | ::1 | GET / | -> Backend-2 | 200 | 13309ms
+2025-12-21T11:09:54.621Z | ::1 | GET / | -> Backend-1 | 200 | 17610ms
+2025-12-21T11:09:54.624Z | ::1 | GET / | -> Backend-1 | 200 | 17609ms
+2025-12-21T11:09:54.623Z | ::1 | GET / | -> Backend-1 | 200 | 17609ms
+2025-12-21T11:09:54.626Z | ::1 | GET / | -> Backend-1 | 200 | 17608ms
+2025-12-21T11:09:54.625Z | ::1 | GET / | -> Backend-1 | 200 | 17608ms
+2025-12-21T11:09:54.629Z | ::1 | GET / | -> Backend-1 | 200 | 17606ms
+2025-12-21T11:09:54.631Z | ::1 | GET / | -> Backend-1 | 200 | 17605ms
+2025-12-21T11:09:54.632Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.627Z | ::1 | GET / | -> Backend-1 | 200 | 17607ms
+2025-12-21T11:09:54.634Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.637Z | ::1 | GET / | -> Backend-1 | 200 | 17602ms
+2025-12-21T11:09:54.635Z | ::1 | GET / | -> Backend-1 | 200 | 17603ms
+2025-12-21T11:09:54.636Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.639Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.633Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.639Z | ::1 | GET / | -> Backend-1 | 200 | 17605ms
+2025-12-21T11:09:54.637Z | ::1 | GET / | -> Backend-1 | 200 | 17605ms
+2025-12-21T11:09:54.641Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.640Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.642Z | ::1 | GET / | -> Backend-1 | 200 | 17604ms
+2025-12-21T11:09:54.657Z | ::1 | GET / | -> Backend-1 | 200 | 17590ms
+2025-12-21T11:09:54.661Z | ::1 | GET / | -> Backend-1 | 200 | 17587ms
+2025-12-21T11:09:54.638Z | ::1 | GET / | -> Backend-1 | 200 | 17605ms
+2025-12-21T11:09:54.666Z | ::1 | GET / | -> Backend-1 | 200 | 17583ms
+2025-12-21T11:09:54.667Z | ::1 | GET / | -> Backend-1 | 200 | 17583ms
+2025-12-21T11:09:54.643Z | ::1 | GET / | -> Backend-1 | 200 | 17603ms
+2025-12-21T11:09:54.668Z | ::1 | GET / | -> Backend-1 | 200 | 17583ms
+2025-12-21T11:09:54.686Z | ::1 | GET / | -> Backend-1 | 200 | 17566ms
+2025-12-21T11:09:54.669Z | ::1 | GET / | -> Backend-1 | 200 | 17583ms
+2025-12-21T11:09:54.687Z | ::1 | GET / | -> Backend-1 | 200 | 17566ms
+2025-12-21T11:09:54.689Z | ::1 | GET / | -> Backend-1 | 200 | 17565ms
+2025-12-21T11:09:54.692Z | ::1 | GET / | -> Backend-1 | 200 | 17563ms
+2025-12-21T11:09:54.664Z | ::1 | GET / | -> Backend-1 | 200 | 17585ms
+2025-12-21T11:09:54.699Z | ::1 | GET / | -> Backend-1 | 200 | 17557ms
+2025-12-21T11:09:54.690Z | ::1 | GET / | -> Backend-1 | 200 | 17564ms
+2025-12-21T11:09:54.693Z | ::1 | GET / | -> Backend-1 | 200 | 17565ms
+2025-12-21T11:09:54.694Z | ::1 | GET / | -> Backend-1 | 200 | 17564ms
+2025-12-21T11:09:54.695Z | ::1 | GET / | -> Backend-1 | 200 | 17564ms
+2025-12-21T11:09:54.691Z | ::1 | GET / | -> Backend-1 | 200 | 17566ms
+2025-12-21T11:09:54.696Z | ::1 | GET / | -> Backend-1 | 200 | 17564ms
+2025-12-21T11:09:54.697Z | ::1 | GET / | -> Backend-1 | 200 | 17563ms
+2025-12-21T11:09:54.698Z | ::1 | GET / | -> Backend-1 | 200 | 17563ms
+2025-12-21T11:15:45.364Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 420ms
+2025-12-21T11:16:34.210Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 6895ms
+2025-12-21T11:16:34.426Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13165ms
+2025-12-21T11:16:34.428Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13167ms
+2025-12-21T11:16:34.425Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13168ms
+2025-12-21T11:16:34.431Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13164ms
+2025-12-21T11:16:34.432Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13164ms
+2025-12-21T11:16:34.434Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13162ms
+2025-12-21T11:16:34.439Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13158ms
+2025-12-21T11:16:34.436Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13162ms
+2025-12-21T11:16:34.442Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13157ms
+2025-12-21T11:16:34.440Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13159ms
+2025-12-21T11:16:34.446Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13154ms
+2025-12-21T11:16:34.443Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13158ms
+2025-12-21T11:16:34.447Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13155ms
+2025-12-21T11:16:34.449Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13155ms
+2025-12-21T11:16:34.455Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13150ms
+2025-12-21T11:16:34.456Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13149ms
+2025-12-21T11:16:34.453Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13151ms
+2025-12-21T11:16:34.458Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13148ms
+2025-12-21T11:16:34.451Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13152ms
+2025-12-21T11:16:34.460Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13148ms
+2025-12-21T11:16:34.459Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13148ms
+2025-12-21T11:16:34.464Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13147ms
+2025-12-21T11:16:34.466Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13143ms
+2025-12-21T11:16:34.463Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13146ms
+2025-12-21T11:16:34.467Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13145ms
+2025-12-21T11:16:34.473Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13140ms
+2025-12-21T11:16:34.470Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13143ms
+2025-12-21T11:16:34.472Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13142ms
+2025-12-21T11:16:34.475Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13140ms
+2025-12-21T11:16:34.469Z | ::1 | GET / | Algo: least-response-time | -> Backend-1 | 200 | 13143ms
+2026-01-08T16:36:00.368Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 701ms
+2026-01-08T16:36:13.276Z | ::1 | GET /.well-known/appspecific/com.chrome.devtools.json | Algo: least-connections | -> Backend-1 | 404 | 10ms
+2026-01-08T16:36:46.291Z | ::1 | GET /.well-known/appspecific/com.chrome.devtools.json | Algo: round-robin | -> Backend-1 | 404 | 6ms
+2026-01-08T16:38:35.260Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 505ms
+2026-01-08T18:06:21.601Z | ::1 | GET /favicon.ico | Algo: least-connections | -> Backend-1 | 404 | 16ms
+2026-01-08T18:06:28.584Z | ::1 | GET /.well-known/appspecific/com.chrome.devtools.json | Algo: least-connections | -> Backend-1 | 404 | 4ms
+2026-01-08T18:06:58.755Z | ::1 | GET /.well-known/appspecific/com.chrome.devtools.json | Algo: least-connections | -> Backend-1 | 404 | 23ms
+2026-01-08T18:07:27.903Z | ::1 | GET /.well-known/appspecific/com.chrome.devtools.json | Algo: round-robin | -> Backend-1 | 404 | 3ms
+2026-01-08T18:10:04.628Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5701ms
+2026-01-08T18:10:04.831Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5499ms
+2026-01-08T18:10:04.835Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5495ms
+2026-01-08T18:10:04.836Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5495ms
+2026-01-08T18:10:04.837Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5494ms
+2026-01-08T18:10:04.839Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5493ms
+2026-01-08T18:10:04.841Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5491ms
+2026-01-08T18:10:04.845Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5488ms
+2026-01-08T18:10:04.846Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5487ms
+2026-01-08T18:10:04.848Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5485ms
+2026-01-08T18:10:04.851Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5483ms
+2026-01-08T18:10:04.849Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5485ms
+2026-01-08T18:10:04.850Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5485ms
+2026-01-08T18:10:04.852Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5483ms
+2026-01-08T18:10:04.854Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5482ms
+2026-01-08T18:10:04.853Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5483ms
+2026-01-08T18:10:04.858Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5479ms
+2026-01-08T18:10:04.860Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5478ms
+2026-01-08T18:10:04.861Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5477ms
+2026-01-08T18:10:04.862Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5477ms
+2026-01-08T18:10:04.859Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5478ms
+2026-01-08T18:10:04.856Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5480ms
+2026-01-08T18:10:04.862Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5509ms
+2026-01-08T18:10:04.863Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 5509ms
+2026-01-08T18:10:04.874Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 5500ms
+2026-01-08T18:10:04.878Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 6585ms
+2026-01-08T18:10:04.876Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 6586ms
+2026-01-08T18:10:04.879Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 6585ms
+2026-01-08T18:10:09.496Z | ::1 | GET / | Algo: round-robin | -> Backend-1 | 200 | 1969ms
+2026-01-08T18:10:09.497Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 1969ms
+2026-01-08T18:10:04.895Z | ::1 | GET / | Algo: round-robin | -> Backend-2 | 200 | 6570ms
+2026-01-08T19:05:20.876Z | ::1 | GET /favicon.ico | Algo: round-robin | -> Backend-1 | 404 | 22ms
+2026-01-08T19:08:35.423Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6376ms
+2026-01-08T19:08:35.639Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6162ms
+2026-01-08T19:08:35.649Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6155ms
+2026-01-08T19:08:35.646Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6161ms
+2026-01-08T19:08:35.643Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6162ms
+2026-01-08T19:08:35.631Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6172ms
+2026-01-08T19:08:35.656Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6152ms
+2026-01-08T19:08:35.652Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6157ms
+2026-01-08T19:08:35.660Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6150ms
+2026-01-08T19:08:35.664Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6148ms
+2026-01-08T19:08:35.667Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6147ms
+2026-01-08T19:08:35.669Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6144ms
+2026-01-08T19:08:35.671Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6143ms
+2026-01-08T19:08:35.673Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6143ms
+2026-01-08T19:08:35.676Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6142ms
+2026-01-08T19:08:35.678Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6141ms
+2026-01-08T19:08:35.683Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6138ms
+2026-01-08T19:08:35.686Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6138ms
+2026-01-08T19:08:35.687Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6138ms
+2026-01-08T19:08:35.681Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6141ms
+2026-01-08T19:08:35.690Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6625ms
+2026-01-08T19:08:35.692Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6627ms
+2026-01-08T19:08:35.687Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6626ms
+2026-01-08T19:08:35.707Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6615ms
+2026-01-08T19:08:35.694Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6626ms
+2026-01-08T19:08:35.705Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6616ms
+2026-01-08T19:08:35.709Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6614ms
+2026-01-08T19:08:35.714Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 6611ms
+2026-01-08T19:08:35.711Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6613ms
+2026-01-08T19:08:35.716Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 6610ms
+2026-01-08T19:08:35.718Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 7323ms
+2026-01-08T19:08:35.731Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 7509ms
+2026-01-08T19:08:35.732Z | ::1 | GET / | Algo: least-connections | -> Backend-2 | 200 | 7509ms
+2026-01-08T19:08:40.140Z | ::1 | GET / | Algo: least-connections | -> Backend-1 | 200 | 3102ms

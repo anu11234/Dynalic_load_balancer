@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Smart Load Balancer Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { background: #0f172a; }
+  </style>
+</head>
+<body class="text-gray-100 min-h-screen">
+  <!-- Login Modal -->
+  <div id="loginModal" class="fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center z-50">
+    <div class="bg-gray-800 p-10 rounded-2xl shadow-2xl w-96 border border-gray-700">
+      <h2 class="text-3xl font-bold mb-8 text-center text-blue-400">Admin Login</h2>
+      <input id="username" type="text" placeholder="Username" class="w-full p-4 mb-5 bg-gray-900 rounded-lg border border-gray-700 focus:outline-none focus:border-blue-500">
+      <input id="password" type="password" placeholder="Password" class="w-full p-4 mb-6 bg-gray-900 rounded-lg border border-gray-700 focus:outline-none focus:border-blue-500">
+      <button onclick="doLogin()" class="w-full py-4 bg-blue-600 rounded-lg hover:bg-blue-700 font-bold text-lg transition">Login</button>
+      <p id="loginError" class="text-red-400 mt-4 text-center font-semibold"></p>
+    </div>
+  </div>
+
+  <!-- Main Dashboard -->
+  <div id="dashboard" class="hidden">
+    <header class="bg-gradient-to-r from-blue-900 to-purple-900 p-6 shadow-2xl flex justify-between items-center">
+      <h1 class="text-4xl font-extrabold tracking-tight">⚡ Ultimate Smart Load Balancer</h1>
+      <div class="flex items-center gap-6">
+        <span class="text-lg">Welcome, <strong>Admin</strong></span>
+        <button onclick="logout()" class="px-6 py-3 bg-red-600 rounded-lg hover:bg-red-700 font-semibold transition">Logout</button>
+      </div>
+    </header>
+
+    <div class="container mx-auto px-6 py-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Key Metrics Cards -->
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-xl font-semibold text-gray-400">Total Requests</h3>
+        <p id="req" class="text-5xl font-bold text-blue-400 mt-4">0</p>
+      </div>
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-xl font-semibold text-gray-400">CPU Load (%)</h3>
+        <p id="cpu" class="text-5xl font-bold text-amber-400 mt-4">0.00%</p>
+      </div>
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-xl font-semibold text-gray-400">Available Memory</h3>
+        <p id="mem" class="text-5xl font-bold text-green-400 mt-4">0.00 GB</p>
+      </div>
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-xl font-semibold text-gray-400">Uptime</h3>
+        <p id="up" class="text-5xl font-bold text-purple-400 mt-4">00:00:00</p>
+      </div>
+    </div>
+
+    <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- History Charts -->
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold mb-6">CPU & Memory History</h3>
+        <canvas id="cpuMemChart"></canvas>
+      </div>
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold mb-6">Request Volume</h3>
+        <canvas id="reqChart"></canvas>
+      </div>
+
+      <!-- Load Distribution & Servers -->
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold mb-6">Backend Load Distribution</h3>
+        <canvas id="loadChart"></canvas>
+      </div>
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold mb-6">Backend Servers Status</h3>
+        <div id="servers" class="space-y-4"></div>
+        <button onclick="saveWeights()" class="mt-6 w-full py-4 bg-purple-600 rounded-lg hover:bg-purple-700 font-bold transition">Save Weights</button>
+      </div>
+    </div>
+
+    <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-8 mt-8">
+      <!-- Configuration Panel -->
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold mb-6">Intelligent Configuration</h3>
+        
+        <div class="mb-6 p-4 bg-gray-900 rounded-lg border border-blue-600">
+          <p class="text-lg font-bold text-blue-400">Current Algorithm</p>
+          <p id="currentAlgo" class="text-2xl font-bold text-white mt-2">Loading...</p>
+          <p class="text-sm text-gray-400 mt-2">🔄 Auto-adaptive mode active<br>(switches based on load)</p>
+        </div>
+
+        <label class="block text-lg mb-3">Manual Override Algorithm</label>
+        <select id="algorithm" class="w-full p-4 bg-gray-900 rounded-lg border border-gray-700 mb-6 focus:outline-none focus:border-blue-500">
+          <option value="round-robin">Round Robin (Low Load)</option>
+          <option value="least-connections">Least Connections + RT (Medium)</option>
+          <option value="least-response-time">Least Response Time (High Load)</option>
+          <option value="weighted-least-connections">Weighted Least Connections</option>
+          <option value="ip-hash">IP Hash (Persistence)</option>
+        </select>
+        <button onclick="updateConfig()" class="w-full py-4 bg-blue-600 rounded-lg hover:bg-blue-700 font-bold transition mb-8">
+          Apply Manual Override (Disables Auto for 5 min)
+        </button>
+
+        <h4 class="text-xl font-bold mb-4">Manual Scaling</h4>
+        <div class="grid grid-cols-2 gap-4">
+          <button onclick="manualScale('up')" class="py-4 bg-green-600 rounded-lg hover:bg-green-700 font-bold transition">Scale Up +</button>
+          <button onclick="manualScale('down')" class="py-4 bg-red-600 rounded-lg hover:bg-red-700 font-bold transition">Scale Down -</button>
+        </div>
+
+        <h4 class="text-xl font-bold mt-8 mb-4">Monitoring</h4>
+        <a href="/metrics" target="_blank" class="block py-3 text-center bg-indigo-600 rounded-lg hover:bg-indigo-700 font-bold">View Prometheus Metrics</a>
+        <p class="mt-4 text-sm text-gray-400">Requests logged to <code>access.log</code></p>
+      </div>
+
+      <!-- Recent Requests Log -->
+      <div class="bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-700 lg:col-span-2">
+        <h3 class="text-2xl font-bold mb-6">Recent Requests Log</h3>
+        <div id="requestLog" class="max-h-96 overflow-y-auto space-y-3 text-sm"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+let token = localStorage.getItem('token');
+let ws;
+const maxPoints = 30;
+let charts = {};
+let lastManualOverride = 0;
+
+function init() {
+  if (token) {
+    document.getElementById('loginModal').classList.add('hidden');
+    document.getElementById('dashboard').classList.remove('hidden');
+    initCharts();
+    connectWS();
+  }
+}
+
+function doLogin() {
+  const username = document.getElementById('username').value.trim();
+  const password = document.getElementById('password').value;
+  fetch('/login', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ username, password })
+  })
+  .then(r => {
+    if (!r.ok) throw new Error();
+    return r.json();
+  })
+  .then(data => {
+    token = data.token;
+    localStorage.setItem('token', token);
+    document.getElementById('loginModal').classList.add('hidden');
+    document.getElementById('dashboard').classList.remove('hidden');
+    initCharts();
+    connectWS();
+    document.getElementById('loginError').textContent = '';
+  })
+  .catch(() => {
+    document.getElementById('loginError').textContent = 'Invalid credentials';
+  });
+}
+
+function logout() {
+  localStorage.removeItem('token');
+  location.reload();
+}
+
+function connectWS() {
+  ws = new WebSocket(`ws://${location.host}/?token=${token}`);
+  ws.onmessage = e => {
+    const d = JSON.parse(e.data);
+    updateMetrics(d);
+    updateCharts(d);
+    updateServers(d.servers);
+    updateLog(d.recentRequests);
+
+    // Update current algorithm display
+    const algoNames = {
+      'round-robin': 'Round Robin',
+      'least-connections': 'Least Connections + RT',
+      'least-response-time': 'Least Response Time',
+      'weighted-least-connections': 'Weighted Least Connections',
+      'ip-hash': 'IP Hash (Persistence)'
+    };
+    document.getElementById('currentAlgo').textContent = algoNames[d.config.algorithm] || d.config.algorithm;
+    document.getElementById('algorithm').value = d.config.algorithm;
+  };
+  ws.onclose = () => setTimeout(connectWS, 3000);
+}
+
+function initCharts() {
+  const opts = {
+    responsive: true,
+    plugins: { legend: { labels: { color: '#e2e8f0' } } },
+    scales: { x: { ticks: { color: '#e2e8f0' } }, y: { ticks: { color: '#e2e8f0' }, grid: { color: '#374151' } } }
+  };
+
+  charts.cpuMem = new Chart(document.getElementById('cpuMemChart'), {
+    type: 'line',
+    data: { labels: [], datasets: [
+      { label: 'CPU Load (%)', data: [], borderColor: '#fbbf24', tension: 0.3 },
+      { label: 'Available Memory (GB)', data: [], borderColor: '#38bdf8', tension: 0.3 }
+    ]},
+    options: opts
+  });
+
+  charts.req = new Chart(document.getElementById('reqChart'), {
+    type: 'line',
+    data: { labels: [], datasets: [{ label: 'Total Requests', data: [], borderColor: '#22d3ee', tension: 0.3 }] },
+    options: opts
+  });
+
+  charts.load = new Chart(document.getElementById('loadChart'), {
+    type: 'doughnut',
+    data: { labels: [], datasets: [{ data: [], backgroundColor: [] }] },
+    options: { plugins: { legend: { position: 'right', labels: { color: '#e2e8f0' } } } }
+  });
+}
+
+function updateMetrics(d) {
+  document.getElementById('req').textContent = d.requests;
+  document.getElementById('cpu').textContent = d.cpu + '%';
+  document.getElementById('mem').textContent = d.freeMemory + ' GB';
+  document.getElementById('up').textContent = formatUptime(d.uptime);
+}
+
+function formatUptime(seconds) {
+  const h = Math.floor(seconds / 3600);
+  const m = Math.floor((seconds % 3600) / 60);
+  const s = seconds % 60;
+  return `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+}
+
+function updateCharts(d) {
+  const time = new Date().toLocaleTimeString();
+
+  if (charts.cpuMem.data.labels.length >= maxPoints) {
+    charts.cpuMem.data.labels.shift();
+    charts.cpuMem.data.datasets.forEach(ds => ds.data.shift());
+  }
+  charts.cpuMem.data.labels.push(time);
+  charts.cpuMem.data.datasets[0].data.push(parseFloat(d.cpu));
+  charts.cpuMem.data.datasets[1].data.push(parseFloat(d.freeMemory));
+  charts.cpuMem.update('none');
+
+  if (charts.req.data.labels.length >= maxPoints) {
+    charts.req.data.labels.shift();
+    charts.req.data.datasets[0].data.shift();
+  }
+  charts.req.data.labels.push(time);
+  charts.req.data.datasets[0].data.push(d.requests);
+  charts.req.update('none');
+
+  charts.load.data.labels = d.servers.map(s => s.name);
+  charts.load.data.datasets[0].data = d.servers.map(s => s.handledRequests || 0);
+  charts.load.data.datasets[0].backgroundColor = d.servers.map(s => 
+    s.alive ? (s.responseTime < 500 ? '#22c55e' : '#facc15') : '#ef4444'
+  );
+  charts.load.update('none');
+}
+
+function updateServers(servers) {
+  const container = document.getElementById('servers');
+  container.innerHTML = '';
+  servers.forEach(s => {
+    const status = s.alive ? (s.responseTime < 500 ? 'UP 🟢' : 'UP 🟡') : 'DOWN 🔴';
+    const color = s.alive ? (s.responseTime < 500 ? 'text-green-400' : 'text-yellow-400') : 'text-red-400';
+    const errorWarning = s.errors > 5 ? '<span class="text-red-400 font-bold"> ⚠ High Errors!</span>' : (s.errors > 0 ? ` Errors: ${s.errors}` : '');
+    const div = document.createElement('div');
+    div.className = 'bg-gray-900 p-5 rounded-lg border border-gray-700 flex items-center justify-between';
+    div.innerHTML = `
+      <div>
+        <span class="font-bold text-lg">${s.name}</span>
+        <span class="${color} font-bold ml-4">${status} • ${s.responseTime.toFixed(0)}ms${errorWarning}</span>
+        <div class="mt-2 text-gray-400">Conn: ${s.connections} • Req: ${s.handledRequests} • Weight: 
+          <input type="number" min="1" value="${s.weight || 1}" data-name="${s.name}" class="weight-input w-20 px-2 py-1 bg-gray-800 border border-gray-600 rounded">
+        </div>
+      </div>
+    `;
+    container.appendChild(div);
+  });
+}
+
+function saveWeights() {
+  const inputs = document.querySelectorAll('.weight-input');
+  const weights = {};
+  inputs.forEach(input => {
+    weights[input.dataset.name] = parseInt(input.value) || 1;
+  });
+  fetch('/servers/weights', {
+    method: 'PATCH',
+    headers: {
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${token}`
+    },
+    body: JSON.stringify(weights)
+  })
+  .then(r => r.ok ? alert('Weights saved successfully!') : alert('Failed to save weights'))
+  .catch(() => alert('Error'));
+}
+
+function updateLog(logs) {
+  const container = document.getElementById('requestLog');
+  container.innerHTML = '';
+  logs.slice(-20).reverse().forEach(r => {
+    const div = document.createElement('div');
+    div.className = 'bg-gray-900 p-3 rounded border border-gray-700';
+    div.textContent = `${r.time.slice(11, 23)} → ${r.target}`;
+    container.appendChild(div);
+  });
+}
+
+function updateConfig() {
+  const algorithm = document.getElementById('algorithm').value;
+  fetch('/config/override', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${token}`
+    },
+    body: JSON.stringify({ algorithm })
+  })
+  .then(r => r.ok ? alert('Manual override applied! Auto-adaptive disabled for 5 minutes.') : alert('Failed'))
+  .catch(() => alert('Error'));
+}
+
+function manualScale(direction) {
+  fetch(`/scale/${direction}`, {
+    method: 'POST',
+    headers: { 'Authorization': `Bearer ${token}` }
+  })
+  .then(r => r.ok ? alert(`Scaled ${direction}!`) : alert('Failed'))
+  .catch(() => alert('Error'));
+}
+
+init();
+</script>
+</body>
+</html>
